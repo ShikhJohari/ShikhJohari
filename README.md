@@ -1,4 +1,4 @@
-# Hi, I'm Shikhar 👋
+# Hi, I'm Shikhar 
 
 Second-year computer science student (B.Tech, class of 2029). AI has made code cheap to write, so I focus on verifying it: tests for the code, and formal specs for the algorithms that matter most. Done right, that lets a small team ship what used to take a big one.
 
@@ -10,4 +10,4 @@ I write mostly **Go**, my first language and still my favourite: HTTP servers an
 
 I'm looking for internships and full-time roles at fast-moving startups, especially in AI and infrastructure. I'm based in India, moving to Canada in 2027, and happy to work US hours remotely with teams in the US, Canada or the EU.
 
-👉 Say hi on [X](https://x.com/moistcookiezz).
+Say hi on [X](https://x.com/moistcookiezz).
